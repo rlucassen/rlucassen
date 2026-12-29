@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I'm a Freelance Microsoft Software Architect & Engineer, currently working for Ortec. Optimizing business processes with software and getting things done by being pragmatic and optimizing my way of working 😁.
+I'm a Microsoft Software Architect & Engineer, currently working at Ortec. Optimizing business processes with software and getting things done by being pragmatic and optimizing my way of working 😁.
